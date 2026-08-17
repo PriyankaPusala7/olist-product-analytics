@@ -1,0 +1,14 @@
+# Dataset files — too large for GitHub, download from Kaggle
+*.csv
+*.db
+*.sqlite
+*.sqlite3
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Screenshots you haven't added yet
+screenshots/*.png
+screenshots/*.jpg
+!screenshots/.gitkeep
